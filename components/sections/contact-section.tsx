@@ -21,7 +21,7 @@ const CONTACT_CHANNELS: ContactChannel[] = [
   },
   {
     id: "github",
-    href: "https://github.com/abdelrahmanmohamed-web",
+    href: `https://github.com/${process.env.GITHUB_USERNAME}`,
     icon: FaGithub,
   },
   {
