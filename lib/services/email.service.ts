@@ -31,7 +31,7 @@ export default async function sendContactEmail({
     const safeEmail = escapeHtml(email);
     const safeMessage = escapeHtml(message).replace(/\n/g, "<br/>");
     const { error } = await resend.emails.send({
-      from: "Abdelrhman Mohamed <contact@contact.abdelrhman.online>",
+      from: "Abdelrhman Mohammad <contact@contact.abdelrhman.online>",
       to: myEmail,
       replyTo: email,
       subject: `Portfolio Contact: ${safeName}`,

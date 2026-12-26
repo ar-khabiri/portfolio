@@ -1,4 +1,4 @@
-# Abdelrhman Mohamed Portfolio
+# Abdelrhman Mohammad Portfolio
 
 <p align="center">
   <img src="./assets/Screenshot.png" alt="Portfolio Preview" width="100%" />
@@ -153,7 +153,7 @@ npm run dev
 
 ## Author
 
-**Abdelrhman Mohamed** — Full-Stack Developer
+**Abdelrhman Mohammad** — Full-Stack Developer
 
 - **Portfolio:** https://abdelrhman.online
 - **GitHub:** https://github.com/abdelrahmanmohamed-web

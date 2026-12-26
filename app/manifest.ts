@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Abdelrhman Mohamed Portfolio",
+    name: "Abdelrhman Mohammad Portfolio",
     short_name: "Abdelrhman",
     description: "Full-Stack Developer | MERN Stack, TypeScript, Next.js.",
 

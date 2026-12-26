@@ -40,14 +40,14 @@ export function generateStaticParams() {
 export const metadata: Metadata = {
   metadataBase: new URL("https://abdelrhman.online"),
 
-  title: "Abdelrhman Mohamed | Frontend Developer",
+  title: "Abdelrhman Mohammad | Full-Stack Developer",
 
   description:
-    "Frontend Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase. Explore my projects and modern web development portfolio.",
+    "Full-Stack Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase. Explore my projects and modern web development portfolio.",
 
   keywords: [
-    "Abdelrhman Mohamed",
-    "Frontend Developer",
+    "Abdelrhman Mohammad",
+    "Full-Stack Developer",
     "React",
     "Next.js",
     "TypeScript",
@@ -57,13 +57,13 @@ export const metadata: Metadata = {
     "Portfolio",
   ],
 
-  authors: [{ name: "Abdelrhman Mohamed" }],
-  creator: "Abdelrhman Mohamed",
+  authors: [{ name: "Abdelrhman Mohammad" }],
+  creator: "Abdelrhman Mohammad",
 
   openGraph: {
-    title: "Abdelrhman Mohamed | Frontend Developer",
+    title: "Abdelrhman Mohammad | Full-Stack Developer",
     description:
-      "Frontend Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
+      "Full-Stack Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
     url: "https://abdelrhman.online",
     siteName: "Abdelrhman Portfolio",
     locale: "en_US",
@@ -73,16 +73,16 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Abdelrhman Mohamed Portfolio",
+        alt: "Abdelrhman Mohammad Portfolio",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Abdelrhman Mohamed | Frontend Developer",
+    title: "Abdelrhman Mohammad | Full-Stack Developer",
     description:
-      "Frontend Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
+      "Full-Stack Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
     images: ["/og-image.png"],
   },
 
@@ -97,16 +97,16 @@ const personJsonLd = {
   "@type": "Person",
   "@id": "https://abdelrhman.online/#person",
 
-  name: "Abdelrhman Mohamed",
+  name: "Abdelrhman Mohammad",
 
   url: "https://abdelrhman.online",
 
   image: "https://abdelrhman.online/hero.jpeg",
 
-  jobTitle: "Frontend Developer",
+  jobTitle: "Full-Stack Developer",
 
   description:
-    "Frontend Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
+    "Full-Stack Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
 
   sameAs: [
     "https://github.com/abdelrahmanmohamed-web",
@@ -135,12 +135,12 @@ const websiteJsonLd = {
   "@type": "WebSite",
   "@id": "https://abdelrhman.online/#website",
 
-  name: "Abdelrhman Mohamed Portfolio",
+  name: "Abdelrhman Mohammad Portfolio",
 
   url: "https://abdelrhman.online",
 
   description:
-    "Personal portfolio of Abdelrhman Mohamed, Frontend Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
+    "Personal portfolio of Abdelrhman Mohammad, Full-Stack Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
 
   inLanguage: "en",
 
