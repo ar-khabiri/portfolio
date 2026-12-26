@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import getFeaturedProjects from "@/lib/services/github.service";
 
+export const revalidate = 3600;
+
 const BASE_URL = "https://abdelrhman.online";
 const LOCALES = ["en", "ar"] as const;
 
