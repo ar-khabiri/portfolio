@@ -4,8 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Abdelrhman Mohamed Portfolio",
     short_name: "Abdelrhman",
-    description:
-      "Frontend Developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
+    description: "Full-Stack Developer | MERN Stack, TypeScript, Next.js.",
 
     start_url: "/",
 
